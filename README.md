@@ -6,15 +6,14 @@ An end-to-end Superstore sales analysis project combining Python-based data insp
 
 ```text
 superstore-sales-analysis/
-├── data/
-│   └── README.md
-├── notebooks/
-│   └── Superstore_Data_Cleaning.ipynb
+├── python
+|   └── Superstore_Data_Cleaning.ipynb
 ├── powerbi/
 │   └── Superstore_Sales_Report.pbix
 ├── sql/
 │   └── Superstore_queries.sql
-├── .gitignore
+├── Superstore_Dataset_Raw
+├── Superstore_Dataset_Cleaned
 ├── README.md
 └── requirements.txt
 ```
